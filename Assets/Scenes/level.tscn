@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://yequkjyq2hyo"]
+
+[ext_resource type="Script" uid="uid://g8b3kuok0m41" path="res://Assets/Script/level.gd" id="1_8kw0n"]
+[ext_resource type="Texture2D" uid="uid://bmwdh06p1co0b" path="res://Assets/Sprites/Background/background-day.png" id="1_ctymt"]
+[ext_resource type="Texture2D" uid="uid://bf8760bckxnfl" path="res://Assets/Sprites/Background/base.png" id="3_yn0lr"]
+
+[node name="Level" type="Node2D" unique_id=875275399]
+script = ExtResource("1_8kw0n")
+
+[node name="ParallaxBackground" type="Parallax2D" parent="." unique_id=1550687730]
+repeat_size = Vector2(288, 0)
+autoscroll = Vector2(-30, 0)
+
+[node name="Background" type="Sprite2D" parent="ParallaxBackground" unique_id=413114287]
+position = Vector2(144, 256)
+texture = ExtResource("1_ctymt")
+
+[node name="ParallaxFloor" type="Parallax2D" parent="." unique_id=893742262]
+repeat_size = Vector2(336, 0)
+autoscroll = Vector2(-60, 0)
+
+[node name="Floor" type="Sprite2D" parent="ParallaxFloor" unique_id=382628765]
+position = Vector2(168, 456)
+texture = ExtResource("3_yn0lr")
