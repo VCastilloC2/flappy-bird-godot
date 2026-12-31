@@ -5,6 +5,8 @@ extends Node2D
 const DAY_TEXTURE = preload("res://Assets/Sprites/Background/background-day.png")
 const NIGHT_TEXTURE = preload("res://Assets/Sprites/Background/background-night.png")
 
+@export var pipe_game_scenes: PackedScene
+
 @export var is_day: bool = true:
 	set(value):
 		is_day = value

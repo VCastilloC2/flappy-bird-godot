@@ -2,12 +2,14 @@
 
 [ext_resource type="Script" uid="uid://g8b3kuok0m41" path="res://Assets/Script/level.gd" id="1_8kw0n"]
 [ext_resource type="Texture2D" uid="uid://bmwdh06p1co0b" path="res://Assets/Sprites/Background/background-day.png" id="1_ctymt"]
+[ext_resource type="PackedScene" uid="uid://doqydl1qnhfd4" path="res://Assets/Scenes/pipes_games.tscn" id="2_w0eeu"]
 [ext_resource type="Texture2D" uid="uid://bf8760bckxnfl" path="res://Assets/Sprites/Background/base.png" id="3_yn0lr"]
 [ext_resource type="PackedScene" uid="uid://br54eln2y507k" path="res://Assets/Scenes/bird.tscn" id="4_jviae"]
 [ext_resource type="PackedScene" uid="uid://cjkg7b1rhhrxr" path="res://Assets/Scenes/top_boundary.tscn" id="5_ga1kr"]
 
 [node name="Level" type="Node2D" unique_id=875275399]
 script = ExtResource("1_8kw0n")
+pipe_game_scenes = ExtResource("2_w0eeu")
 
 [node name="ParallaxBackground" type="Parallax2D" parent="." unique_id=1550687730]
 repeat_size = Vector2(288, 0)
@@ -30,3 +32,5 @@ position = Vector2(48, 28)
 
 [node name="TopBoundary" parent="." unique_id=1372717749 instance=ExtResource("5_ga1kr")]
 position = Vector2(0, -8)
+
+[node name="TimerPipe" type="Timer" parent="." unique_id=1191623310]

@@ -1,14 +1,13 @@
 [gd_scene format=3 uid="uid://di2baqcd24jbu"]
 
 [ext_resource type="Script" uid="uid://cd3bmx7dr2oo0" path="res://Assets/Script/pipe.gd" id="1_1q0ce"]
-[ext_resource type="Texture2D" uid="uid://cl03t3cdxh4tg" path="res://Assets/Sprites/Pipe/pipe-red.png" id="2_1q0ce"]
+[ext_resource type="Texture2D" uid="uid://4lepeiol2gxr" path="res://Assets/Sprites/Pipe/pipe-green.png" id="2_1q0ce"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_1q0ce"]
 size = Vector2(48, 312)
 
 [node name="Pipe" type="Area2D" unique_id=203196789]
 script = ExtResource("1_1q0ce")
-pipe_color = 1
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=987397897]
 texture = ExtResource("2_1q0ce")
