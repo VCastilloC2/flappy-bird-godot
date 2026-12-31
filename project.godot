@@ -31,8 +31,7 @@ mouse_cursor/custom_image="uid://eooyjcuhislx"
 folder_colors={
 "res://Assets/": "green",
 "res://Assets/Icons/": "red",
-"res://Assets/Sprites/": "blue",
-"res://Interfaz/": "blue"
+"res://Assets/Sprites/": "blue"
 }
 
 [gui]
