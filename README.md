@@ -41,6 +41,8 @@ flappy-bird-godot/
 │   ├── Audio/
 │   ├── Fonts/
 │   ├── Icons/
+│   ├── Scenes/
+│   ├── Script/
 │   └── Sprites/
 ├── project.godot
 └── README.md
