@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://br54eln2y507k"]
+
+[ext_resource type="Script" uid="uid://namwoqmsedjd" path="res://Assets/Script/bird.gd" id="1_l2v67"]
+[ext_resource type="Texture2D" uid="uid://b7orc500xxk1b" path="res://Assets/Sprites/Characters/yellowbird-downflap.png" id="1_lwvwj"]
+[ext_resource type="Texture2D" uid="uid://laqb8la22aqd" path="res://Assets/Sprites/Characters/yellowbird-midflap.png" id="2_l2v67"]
+[ext_resource type="Texture2D" uid="uid://dpt8p0gruorx0" path="res://Assets/Sprites/Characters/yellowbird-upflap.png" id="3_71b5w"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_utoqo"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_lwvwj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_l2v67")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_71b5w")
+}],
+"loop": 1,
+"name": &"Fly",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_l2v67")
+}],
+"loop": 1,
+"name": &"Idea",
+"speed": 5.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_73myd"]
+radius = 8.0
+height = 26.0
+
+[node name="Bird" type="CharacterBody2D" unique_id=352625868]
+script = ExtResource("1_l2v67")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=384775748]
+sprite_frames = SubResource("SpriteFrames_utoqo")
+animation = &"Fly"
+autoplay = "Fly"
+frame_progress = 0.23697709
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=201397078]
+rotation = 1.5707964
+shape = SubResource("CapsuleShape2D_73myd")
