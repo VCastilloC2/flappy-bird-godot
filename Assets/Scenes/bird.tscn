@@ -41,7 +41,7 @@ script = ExtResource("1_l2v67")
 sprite_frames = SubResource("SpriteFrames_utoqo")
 animation = &"Fly"
 autoplay = "Fly"
-frame_progress = 0.23697709
+frame_progress = 0.12915868
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=201397078]
 rotation = 1.5707964

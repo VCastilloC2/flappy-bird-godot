@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://cjkg7b1rhhrxr"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_k3l2y"]
+size = Vector2(291.25, 13)
+
+[node name="TopBoundary" type="StaticBody2D" unique_id=1372717749]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=752829399]
+position = Vector2(144, 1.5)
+shape = SubResource("RectangleShape2D_k3l2y")
+debug_color = Color(0.3019608, 0.75686276, 0.79607844, 1)
